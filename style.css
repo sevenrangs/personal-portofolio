@@ -79,6 +79,12 @@ body.dark-mode {
     box-sizing: border-box;
 }
 
+.lucide {
+    width: 1em;
+    height: 1em;
+    stroke-width: 2.5;
+}
+
 html {
     scroll-behavior: smooth;
 }
@@ -250,6 +256,14 @@ a {
 
 .theme-toggle:hover {
     box-shadow: var(--shadow-offset-x) var(--shadow-offset-y) 0px 0px var(--shadow-color);
+}
+
+body.dark-mode .theme-toggle {
+    background-color: #333333;
+}
+
+body.dark-mode .theme-toggle:hover {
+    background-color: #444444;
 }
 
 .sun-icon, .moon-icon {
@@ -720,6 +734,10 @@ body:not(.dark-mode) .moon-icon {
     height: 100%;
     object-fit: cover;
     border-radius: 0px;
+}
+
+.experience-image-contain img {
+    object-fit: contain;
 }
 
 @media (max-width: 768px) {
